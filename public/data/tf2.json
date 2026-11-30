@@ -8,7 +8,7 @@
     "engine": "Source",
     "accent": "#ffb86a",
     "defaultTestedVersion": 11076587,
-    "importedAt": "2026-10-19",
+    "importedAt": "2026-11-30",
     "sourceCount": 6
   },
   "entries": [
@@ -3255,10 +3255,10 @@
         "key": "CTeamplayRoundBasedRules::CheckRespawnWaves",
         "kind": "vtable",
         "values": {
-          "windows": "232",
-          "windows64": "232",
-          "linux": "234",
-          "linux64": "234"
+          "windows": "233",
+          "windows64": "233",
+          "linux": "235",
+          "linux64": "235"
         }
       },
       "functionConfig": {
@@ -3295,10 +3295,10 @@
         "key": "CTeamplayRoundBasedRules::GetRespawnWaveMaxLength",
         "kind": "vtable",
         "values": {
-          "windows": "177",
-          "windows64": "177",
-          "linux": "178",
-          "linux64": "178"
+          "windows": "178",
+          "windows64": "178",
+          "linux": "179",
+          "linux64": "179"
         }
       },
       "functionConfig": {
@@ -3353,10 +3353,10 @@
         "key": "CTeamplayRoundBasedRules::RoundRespawn",
         "kind": "vtable",
         "values": {
-          "windows": "230",
-          "windows64": "230",
-          "linux": "232",
-          "linux64": "232"
+          "windows": "231",
+          "windows64": "231",
+          "linux": "233",
+          "linux64": "233"
         }
       },
       "functionConfig": {
@@ -3393,10 +3393,10 @@
         "key": "CTeamplayRules::PlayerMayCapturePoint",
         "kind": "vtable",
         "values": {
-          "windows": "160",
-          "windows64": "160",
-          "linux": "161",
-          "linux64": "161"
+          "windows": "161",
+          "windows64": "161",
+          "linux": "162",
+          "linux64": "162"
         }
       },
       "functionConfig": {
@@ -3465,10 +3465,10 @@
         "key": "CTeamplayRules::SetWinningTeam",
         "kind": "vtable",
         "values": {
-          "windows": "165",
-          "windows64": "165",
-          "linux": "166",
-          "linux64": "166"
+          "windows": "166",
+          "windows64": "166",
+          "linux": "167",
+          "linux64": "167"
         }
       },
       "functionConfig": {
@@ -4034,10 +4034,10 @@
         "key": "CTFGameRules::ShouldRespawnQuickly",
         "kind": "vtable",
         "values": {
-          "windows": "178",
-          "windows64": "178",
-          "linux": "179",
-          "linux64": "179"
+          "windows": "179",
+          "windows64": "179",
+          "linux": "180",
+          "linux64": "180"
         }
       },
       "functionConfig": {
@@ -6360,6 +6360,36 @@
           "windows64": "\\x48\\x83\\xEC\\x2A\\x48\\x8B\\x05\\x2A\\x2A\\x2A\\x2A\\x48\\x85\\xC0\\x0F\\x85\\x2A\\x2A\\x2A\\x2A\\x48\\x89\\x74\\x24",
           "linux": "@_Z27GetProtoScriptObjDefManagerv",
           "linux64": "@_Z27GetProtoScriptObjDefManagerv"
+        }
+      }
+    },
+    {
+      "id": "gettfconditionfromname-function",
+      "name": "GetTFConditionFromName()",
+      "gamedataKey": "GetTFConditionFromName()",
+      "category": "function",
+      "scopeType": "global",
+      "scope": "Global",
+      "description": "Function signature sourced from SM-TFUtils.",
+      "notes": "Imported from upstream gamedata. Check the linked source and current server binary before production use.",
+      "provider": {
+        "id": "tfutils",
+        "name": "SM-TFUtils",
+        "url": "https://github.com/nosoop/SM-TFUtils/blob/master/gamedata/tf2.utils.nosoop.txt"
+      },
+      "sources": [
+        {
+          "id": "tfutils",
+          "name": "SM-TFUtils",
+          "url": "https://github.com/nosoop/SM-TFUtils/blob/master/gamedata/tf2.utils.nosoop.txt",
+          "testedVersion": 11076587
+        }
+      ],
+      "signature": {
+        "key": "GetTFConditionFromName()",
+        "library": "server",
+        "values": {
+          "linux": "@_Z22GetTFConditionFromNamePKc"
         }
       }
     },
