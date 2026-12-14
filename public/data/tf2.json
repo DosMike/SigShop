@@ -8,7 +8,7 @@
     "engine": "Source",
     "accent": "#ffb86a",
     "defaultTestedVersion": 11076587,
-    "importedAt": "2026-11-30",
+    "importedAt": "2026-12-14",
     "sourceCount": 6
   },
   "entries": [
@@ -910,8 +910,8 @@
         "key": "CBaseObject::FindSnapToBuildPos",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x58\\x53\\x57\\x8B\\xF9\\x89\\x7D\\xF4",
-          "windows64": "\\x48\\x89\\x4C\\x24\\x08\\x53\\x57\\x41\\x54\\x48\\x81\\xEC\\xD0\\x00\\x00\\x00",
+          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x5C\\x53\\x8B\\xD9\\x57",
+          "windows64": "\\x48\\x89\\x4C\\x24\\x08\\x53\\x41\\x54\\x41\\x57",
           "linux": "@_ZN11CBaseObject18FindSnapToBuildPosEPS_",
           "linux64": "@_ZN11CBaseObject18FindSnapToBuildPosEPS_"
         }
@@ -2620,7 +2620,7 @@
         "key": "CLagCompensationManager::FinishLagCompensation()",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x44\\x8B\\x15\\x2A\\x2A\\x2A\\x2A\\x53\\x56\\x33\\xF6",
+          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x44\\x8B\\x15\\x2A\\x2A\\x2A\\x2A\\x53\\x33\\xDB\\x57\\x89\\x5D\\xC8\\x8B\\xF9\\x89\\x5D\\xCC",
           "windows64": "\\x4C\\x8B\\xDC\\x49\\x89\\x4B\\x08\\x53\\x48\\x81\\xEC\\xD0\\x00\\x00\\x00",
           "linux": "@_ZN23CLagCompensationManager21FinishLagCompensationEP11CBasePlayer",
           "linux64": "@_ZN23CLagCompensationManager21FinishLagCompensationEP11CBasePlayer"
@@ -2653,7 +2653,7 @@
         "key": "CLagCompensationManager::StartLagCompensation()",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x28\\x57\\x8B\\xF9\\x89\\x7D\\xE4",
+          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x2C\\x57\\x8B\\xF9\\x89\\x7D\\xE0\\x83\\xBF\\x14\\x4D\\x01\\x00\\x00\\x74\\x2A",
           "windows64": "\\x40\\x55\\x57\\x41\\x55\\x48\\x81\\xEC\\xA0\\x00\\x00\\x00",
           "linux": "@_ZN23CLagCompensationManager20StartLagCompensationEP11CBasePlayerP8CUserCmd",
           "linux64": "@_ZN23CLagCompensationManager20StartLagCompensationEP11CBasePlayerP8CUserCmd"
@@ -4248,7 +4248,7 @@
         "key": "CTFKnife::CanPerformBackstabAgainstTarget",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\x51\\x53\\x56\\x8B\\x75\\x08\\x8B\\xD9\\x57\\x85\\xF6\\x0F\\x84\\x2A\\x2A\\x2A\\x2A\\x6A\\x01",
+          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x3C\\x53\\x56\\x57\\x8B\\x7D\\x08\\x8B\\xD9\\x85\\xFF\\x0F\\x84\\x2A\\x2A\\x2A\\x2A\\x6A\\x01",
           "windows64": "\\x48\\x89\\x5C\\x24\\x08\\x48\\x89\\x6C\\x24\\x10\\x48\\x89\\x74\\x24\\x18\\x57\\x48\\x83\\xEC\\x40\\x0F\\x29\\x74\\x24\\x30",
           "linux": "@_ZN8CTFKnife31CanPerformBackstabAgainstTargetEP9CTFPlayer",
           "linux64": "@_ZN8CTFKnife31CanPerformBackstabAgainstTargetEP9CTFPlayer"
@@ -4443,7 +4443,7 @@
         "key": "CTFPlayer::DropCurrencyPack",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x18\\x57\\x8B\\xF9\\x8B\\x07",
+          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x24\\x57\\x8B\\xF9\\x8B\\x07",
           "windows64": "\\x48\\x89\\x5C\\x24\\x08\\x48\\x89\\x6C\\x24\\x18\\x48\\x89\\x74\\x24\\x20\\x57\\x48\\x83\\xEC\\x70",
           "linux": "@_ZN9CTFPlayer16DropCurrencyPackE17CurrencyRewards_tibP11CBasePlayer",
           "linux64": "@_ZN9CTFPlayer16DropCurrencyPackE17CurrencyRewards_tibP11CBasePlayer"
@@ -4728,7 +4728,7 @@
         "kind": "member",
         "values": {
           "windows": "8972",
-          "linux": "8980"
+          "linux": "8984"
         }
       }
     },
@@ -5078,7 +5078,7 @@
         "key": "CTFPlayerShared::ApplyRocketPackStun",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\xF3\\x0F\\x10\\x05\\x2A\\x2A\\x2A\\x2A\\x83\\xEC\\x7C",
+          "windows": "\\x55\\x8B\\xEC\\xD9\\x45\\x08\\x83\\xEC\\x7C",
           "windows64": "\\x48\\x8B\\xC4\\x55\\x48\\x81\\xEC\\x40\\x01\\x00\\x00",
           "linux": "@_ZN15CTFPlayerShared19ApplyRocketPackStunEf",
           "linux64": "@_ZN15CTFPlayerShared19ApplyRocketPackStunEf"
@@ -5211,7 +5211,7 @@
         "key": "CTFPlayerShared::ConditionGameRulesThink",
         "library": "server",
         "values": {
-          "windows": "\\x53\\x8B\\xDC\\x83\\xEC\\x08\\x83\\xE4\\xF0\\x83\\xC4\\x04\\x55\\x8B\\x6B\\x04\\x89\\x6C\\x24\\x04\\x8B\\xEC\\x81\\xEC\\x08\\x01\\x00\\x00\\x56\\x57\\x8B\\xF9\\x89\\x7D\\xC8",
+          "windows": "\\x53\\x8B\\xDC\\x83\\xEC\\x08\\x83\\xE4\\xF0\\x83\\xC4\\x04\\x55\\x8B\\x6B\\x04\\x89\\x6C\\x24\\x04\\x8B\\xEC\\x81\\xEC\\x28\\x01\\x00\\x00\\x56\\x57\\x8B\\xF9\\x89\\x7D\\xB4",
           "windows64": "\\x48\\x8B\\xC4\\x48\\x89\\x48\\x08\\x55\\x53\\x56\\x57\\x41\\x54\\x41\\x56",
           "linux": "@_ZN15CTFPlayerShared23ConditionGameRulesThinkEv",
           "linux64": "@_ZN15CTFPlayerShared23ConditionGameRulesThinkEv"
@@ -5499,7 +5499,7 @@
         "library": "server",
         "values": {
           "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x28\\x57\\x8B\\xF9\\x89\\x7D\\xF0",
-          "windows64": "\\x40\\x56\\x48\\x81\\xEC\\xB0\\x00\\x00\\x00",
+          "windows64": "\\x40\\x56\\x48\\x81\\xEC\\xB0\\x00\\x00\\x00\\x48\\x8B\\xF1\\x48\\x8B\\x89\\xC0\\x01\\x00\\x00",
           "linux": "@_ZN15CTFPlayerShared29RadiusCurrencyCollectionCheckEv",
           "linux64": "@_ZN15CTFPlayerShared29RadiusCurrencyCollectionCheckEv"
         }
@@ -5531,7 +5531,7 @@
         "key": "CTFPlayerShared::RadiusSpyScan",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x1C\\x56\\x8B\\xF1\\x89\\x75\\xF8",
+          "windows": "\\x55\\x8B\\xEC\\x83\\xEC\\x20\\x56\\x8B\\xF1\\x89\\x75\\xF8",
           "windows64": "\\x41\\x55\\x48\\x81\\xEC\\x80\\x00\\x00\\x00\\x4C\\x8B\\xE9\\x48\\x8B\\x89\\xC0\\x01\\x00\\x00",
           "linux": "@_ZN15CTFPlayerShared13RadiusSpyScanEv",
           "linux64": "@_ZN15CTFPlayerShared13RadiusSpyScanEv"
@@ -5735,7 +5735,7 @@
         "key": "CTFSniperRifle::ExplosiveHeadShot",
         "library": "server",
         "values": {
-          "windows": "\\x55\\x8B\\xEC\\x81\\xEC\\x0C\\x02\\x00\\x00\\x56\\x57\\x8B\\x7D\\x08",
+          "windows": "\\x55\\x8B\\xEC\\x81\\xEC\\x18\\x02\\x00\\x00\\x56\\x57",
           "windows64": "\\x48\\x85\\xD2\\x0F\\x84\\x2A\\x2A\\x2A\\x2A\\x48\\x8B\\xC4\\x55\\x56\\x41\\x55",
           "linux": "@_ZN14CTFSniperRifle17ExplosiveHeadShotEP9CTFPlayerS1_",
           "linux64": "@_ZN14CTFSniperRifle17ExplosiveHeadShotEP9CTFPlayerS1_"
